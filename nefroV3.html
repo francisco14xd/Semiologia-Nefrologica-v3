@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Síntesis Clínica: Nefrourología</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+            color: #212529;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #0056b3;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #007bff;
+        }
+        h3, h4 {
+            color: #343a40;
+        }
+        /* Estilo para las secciones principales colapsables */
+        details.seccion {
+            background: #ffffff;
+            border: 1px solid #dee2e6;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        details.seccion > summary {
+            font-size: 1.5rem;
+            font-weight: 600;
+            padding: 15px 20px;
+            cursor: pointer;
+            list-style: none; /* Oculta el marcador por defecto */
+            background-color: #f1f3f5;
+            border-bottom: 1px solid #dee2e6;
+            border-radius: 8px 8px 0 0;
+        }
+        details.seccion > summary::-webkit-details-marker {
+            display: none; /* Oculta marcador en Chrome/Safari */
+        }
+        details.seccion[open] > summary {
+            background-color: #e9ecef;
+            border-radius: 8px 8px 0 0;
+        }
+        .contenido-seccion {
+            padding: 20px;
+        }
+        
+        /* Estilo para las sub-secciones colapsables */
+        details.sub-seccion {
+            background: #fdfdfd;
+            border: 1px solid #e9ecef;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        details.sub-seccion > summary {
+            font-size: 1.1rem;
+            font-weight: bold;
+            padding: 10px 15px;
+            cursor: pointer;
+            list-style-position: inside;
+            background-color: #f8f9fa;
+        }
+        details.sub-seccion[open] > summary {
+            background-color: #f1f3f5;
+        }
+        .contenido-sub-seccion {
+            padding: 15px 15px 15px 40px; /* Indentación para el contenido */
+        }
+
+        /* Estilos para Tablas */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            margin-bottom: 15px;
+        }
+        th, td {
+            border: 1px solid #ced4da;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background-color: #e9ecef;
+            font-weight: 600;
+        }
+        tbody tr:nth-child(odd) {
+            background-color: #f8f9fa;
+        }
+        
+        /* Estilos para elementos especiales */
+        .perla-clinica {
+            background-color: #fff3cd;
+            border-left: 5px solid #ffeeba;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+        }
+        .analogia {
+            background-color: #e6f7ff;
+            border-left: 5px solid #b3e0ff;
+            padding: 15px;
+            margin-top: 20px;
+            border-radius: 4px;
+        }
+        #indice {
+            background: #fff;
+            padding: 15px 25px;
+            border-radius: 8px;
+            border: 1px solid #dee2e6;
+            margin-bottom: 25px;
+        }
+        #indice ul {
+            padding-left: 20px;
+        }
+        #indice li {
+            margin-bottom: 8px;
+        }
+        a {
+            color: #0056b3;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Síntesis Clínica Detallada del Capítulo de Nefrourología</h1>
+    <p>Actuando como experto en Semiología Médica, esta síntesis se basa exclusivamente en la información provista por los textos de referencia (Guía de Semiología de la U, Argente y Goic), priorizando la máxima utilidad clínica y la exhaustividad de los detalles semiológicos.</p>
+
+    <nav id="indice">
+        <h2>Índice Rápido</h2>
+        <ul>
+            <li><a href="#seccion1">I. Definiciones Clave</a></li>
+            <li><a href="#seccion2">II. Signos y Síntomas Cardinales</a></li>
+            <li><a href="#seccion3">III. Técnicas de Exploración (Semiología)</a></li>
+            <li><a href="#seccion4">IV. Síndromes Principales Desarrollados</a></li>
+        </ul>
+    </nav>
+
+    <details class="seccion" id="seccion1">
+        <summary>I. Definiciones Clave</summary>
+        <div class="contenido-seccion">
+            <p>El Sistema Nefrourológico incluye los riñones (órganos retroperitoneales) y el sistema de vías urinarias (uréteres, vejiga, uretra).</p>
+            <table>
+                <tbody>
+                    <tr><td><strong>1. Proteinuria:</strong></td><td>Presencia anormal de proteínas en la orina, excediendo los 150 mg/día.<br>◦ <strong>Proteinuria Masiva (Rango Nefrótico):</strong> Excreción > 3,5 g/24 horas.</td></tr>
+                    <tr><td><strong>2. Hematuria:</strong></td><td>Presencia de sangre en la orina (glomerular vs. urológica).</td></tr>
+                    <tr><td><strong>3. Poliuria:</strong></td><td>Diuresis diaria > 3.000 mL (o > 2.000 mL según Goic).</td></tr>
+                    <tr><td><strong>4. Oliguria:</strong></td><td>Diuresis < 500 mL/día (o < 400 mL/24h según Goic). En IRA: < 0,5 mL/Kg/h > 6h.</td></tr>
+                    <tr><td><strong>5. Anuria:</strong></td><td>Ausencia total de orina (< 100 mL/24h se llama oligoanuria). Anuria total orienta a IRA posrenal.</td></tr>
+                    <tr><td><strong>6. Polaquiuria:</strong></td><td>Aumento en la frecuencia de las micciones (volúmenes pequeños).</td></tr>
+                    <tr><td><strong>7. Nicturia:</strong></td><td>Aumento de micciones durante la noche.</td></tr>
+                    <tr><td><strong>8. Disuria:</strong></td><td>Trastorno o dolor durante la emisión de orina.</td></tr>
+                    <tr><td><strong>9. Neumaturia/Fecaluria:</strong></td><td>Expulsión de gas o contenido fecal con la orina, sugiriendo fístula colovesical.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </details>
+
+    <details class="seccion" id="seccion2" open>
+        <summary>II. Signos y Síntomas Cardinales</summary>
+        <div class="contenido-seccion">
+            
+            <details class="sub-seccion">
+                <summary>A. Dolor Nefrourológico</summary>
+                <div class="contenido-sub-seccion">
+                    <p>El dolor puede ser de origen renal, ureteral, vesical o prostático.</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tipo de Dolor</th>
+                                <th>Características Semiologicas</th>
+                                <th>Fisiopatología / Etiología</th>
+                                <th>DxD y Perlas Clínicas</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Dolor Renal</strong></td>
+                                <td>Sordo, constante, moderada intensidad, inicio insidioso. Localizado en fosa lumbar.</td>
+                                <td>Distensión de la cápsula renal (el parénquima no duele). Por inflamación, tumor, obstrucción crónica.</td>
+                                <td>En neoplasias, es crónico, asociado a baja de peso y hematuria.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Cólico Renoureteral</strong></td>
+                                <td>Agudo, intenso, fluctuante, cólico. Irradiación anterior a flanco y descendente a genitales. <strong>Inquietud psicomotora</strong>.</td>
+                                <td>Distensión brusca de vías urinarias o espasmos. Causa más frecuente: <strong>litiasis urinaria</strong>.</td>
+                                <td>La inquietud lo diferencia del abdomen agudo. DxD: Pielonefritis, apendicitis, anexitis.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Dolor Vesical</strong></td>
+                                <td>Relacionado con la repleción (globo vesical), disminuye con micción. Suprapúbico.</td>
+                                <td>Sobredistensión vesical o inflamación (cistitis, tumor).</td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Dolor Uretral</strong></td>
+                                <td>Se percibe en uretra (antes, durante o después de micción).</td>
+                                <td>Periuretritis, prostatitis, litiasis.</td>
+                                <td><strong>Tenesmo vesical:</strong> sensación de evacuación al final. <strong>Estranguria:</strong> dolor intenso con goteo.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>B. Edema Renal</summary>
+                <div class="contenido-sub-seccion">
+                    <p>Características distintivas:</p>
+                    <ul>
+                        <li><strong>Apariencia:</strong> Pálido (piel blanca), blando y de temperatura normal/fría. Signo de la fóvea o godet positivo.</li>
+                        <li><strong>Distribución:</strong> Predominio matinal. Compromete precozmente la cara (región periorbitaria, facies vultuosa).</li>
+                        <li><strong>Evolución:</strong> No se reduce durante el reposo nocturno. Puede progresar a anasarca.</li>
+                        <li><strong>Fisiopatología:</strong>
+                            <ul>
+                                <li><strong>SN (Underfilling):</strong> Hipoalbuminemia → baja presión oncótica → salida de agua al intersticio → baja volemia efectiva → activación SRAA → retención de agua y sal.</li>
+                                <li><strong>SNi y ERC (Overfilling):</strong> Hipervolemia primaria por disminución del filtrado glomerular y retención hidrosalina.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>C. Alteraciones de la Orina</summary>
+                <div class="contenido-sub-seccion">
+                    <h4>1. Proteinuria</h4>
+                    <ul>
+                        <li>Se manifiesta clínicamente como <strong>orina espumosa</strong>.</li>
+                        <li>La proteinuria masiva es el sello del Síndrome Nefrótico (SN).</li>
+                    </ul>
+                    <div class="perla-clinica">
+                        <strong>Perla Clínica DxD Mieloma Múltiple:</strong> Las tiras reactivas (método cualitativo) detectan principalmente albúmina. En la proteinuria por sobrecarga (ej., Mieloma Múltiple), la tira reactiva puede ser <strong>negativa</strong> (porque la proteína de Bence Jones no es albúmina), mientras que el método semicuantitativo con ácido sulfosalicílico es <strong>positivo (++++++)</strong> y la proteinuria de 24 horas es masiva. Esta discordancia es clave.
+                    </div>
+                    
+                    <h4>2. Hematuria</h4>
+                    <p>La hematuria total hace necesario distinguir su origen.</p>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Característica</th>
+                                <th>Hematuria Glomerular (Médica/Alta)</th>
+                                <th>Hematuria Urológica (Baja)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Color</strong></td>
+                                <td>Oscuro, como “Coca-Cola” o “café”.</td>
+                                <td>Rojo.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Momento Miccional</strong></td>
+                                <td>Total.</td>
+                                <td>Puede ser inicial, terminal o total.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Coágulos</strong></td>
+                                <td>Sin coágulos.</td>
+                                <td>Suelen haber coágulos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Morfología GR</strong></td>
+                                <td>Glóbulos Rojos <strong>Dismórficos</strong> (acantocitos).</td>
+                                <td>Glóbulos Rojos <strong>Isomórficos</strong> (eumórficos).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Sedimento</strong></td>
+                                <td><strong>Cilindros hemáticos</strong> (patognomónico del SNA).</td>
+                                <td>No hay cilindros hemáticos.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Origen</strong></td>
+                                <td>Lesión de la barrera capilar glomerular.</td>
+                                <td>Lesiones de la vía urinaria (tumores, litiasis, infecciones).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p><strong>Diagnóstico Topográfico (Según la Micción):</strong></p>
+                    <ul>
+                        <li><strong>Inicial:</strong> Lesión en la uretra.</li>
+                        <li><strong>Terminal:</strong> Lesión en el cuello vesical o próstata.</li>
+                        <li><strong>Total:</strong> Lesión en riñón, uréter, vejiga (o glomerular).</li>
+                    </ul>
+                </div>
+            </details>
+
+        </div>
+    </details>
+
+    <details class="seccion" id="seccion3">
+        <summary>III. Técnicas de Exploración (Semiología)</summary>
+        <div class="contenido-seccion">
+            
+            <details class="sub-seccion">
+                <summary>A. Examen Físico General</summary>
+                <div class="contenido-sub-seccion">
+                    <h4>1. Impresión General y Facies:</h4>
+                    <ul>
+                        <li><strong>Facies Vultuosa:</strong> Aspecto abotagado de la cara, edema periorbitario (SNi y SN).</li>
+                        <li><strong>Facies Urémica:</strong> Piel pálida amarillenta (anemia + cromógenos). Puede haber equimosis, petequias (trombocitopatía urémica) y escarcha urémica (histórico).</li>
+                    </ul>
+                    <h4>2. Edema: Búsqueda del Signo de la Fóvea (Godet):</h4>
+                    <p>Se presiona sobre un plano óseo (tibia, maléolos, sacro). Se valora en grados (1 a 4) según profundidad y tiempo de recuperación.</p>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>B. Examen Específico de la Región Renal</summary>
+                <div class="contenido-sub-seccion">
+                    <p>Los riñones son órganos retroperitoneales profundos.</p>
+                    
+                    <h4>1. Inspección</h4>
+                    <ul>
+                        <li>Puede observarse abultamientos abdominales (hidronefrosis, poliquistosis, cáncer).</li>
+                        <li><strong>Absceso perirrenal:</strong> Signos inflamatorios en zona lumbar (edema, eritema).</li>
+                        <li><strong>Tumoración en Hipogastrio:</strong> Sugiere globo vesical.</li>
+                    </ul>
+                    
+                    <h4>2. Palpación (Bimanual)</h4>
+                    <ul>
+                        <li><strong>Técnica de Guyón (Paso a Paso):</strong>
+                            <ol>
+                                <li>Paciente en decúbito dorsal, relajado.</li>
+                                <li>Examinador del lado del riñón a palpar.</li>
+                                <li><strong>Mano Posterior (Pasiva):</strong> Transversal en fosa lumbar, dedos en ángulo costomuscular.</li>
+                                <li><strong>Mano Anterior (Activa):</strong> Paralela a línea media, avanza desde fosa ilíaca hacia arriba.</li>
+                                <li>Se pide inspiración profunda. Mano anterior busca el riñón.</li>
+                                <li><strong>Perla Clínica:</strong> La profundización se hace durante la <strong>espiración</strong> (relajación).</li>
+                            </ol>
+                        </li>
+                        <li><strong>Peloteo Renal (Guyón modificada):</strong>
+                            <ol>
+                                <li>Mano posterior (lumbar) flexiona bruscamente los dedos, impulsando el órgano hacia adelante.</li>
+                                <li>Mano anterior percibe el impulso o "rebote".</li>
+                                <li><strong>Utilidad:</strong> Diferenciar tumor del flanco con contacto posterior.</li>
+                            </ol>
+                        </li>
+                        <li><strong>Hallazgos Normales:</strong> Solo en delgados se palpa 1/3 inferior de riñón derecho o polo inferior izquierdo.</li>
+                    </ul>
+                    
+                    <h4>3. Percusión</h4>
+                    <ul>
+                        <li><strong>Puñopercusión Lumbar (Maniobra de Murphy):</strong>
+                            <ol>
+                                <li>Paciente sentado o de pie, inclinado.</li>
+                                <li>Se golpea la fosa lumbar (ángulo costovertebral) con borde cubital o puño.</li>
+                                <li><strong>Positivo (Dolor):</strong> Sugiere pielonefritis, perinefritis, litiasis o tumor.</li>
+                            </ol>
+                        </li>
+                    </ul>
+                    
+                    <h4>4. Auscultación</h4>
+                    <ul>
+                        <li>Sobre abdomen anterior (periumbilical) o lumbar.</li>
+                        <li>Buscar <strong>soplos</strong> (sugiere estenosis de arteria renal).</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>C. Exploración del Tracto Urinario Bajo</summary>
+                <div class="contenido-sub-seccion">
+                    <h4>1. Puntos Ureterales</h4>
+                    <ul>
+                        <li><strong>Punto Ureteral Superior (Paraumbilical):</strong> Intersección de línea umbilical y vertical sobre McBurney. Evalúa sensibilidad de pelvis renal.</li>
+                        <li><strong>Punto Ureteral Medio:</strong> En línea bi-ilíaca y vertical sobre espina del pubis.</li>
+                        <li><strong>Punto Ureteral Inferior:</strong> Se explora por tacto rectal.</li>
+                    </ul>
+                    
+                    <h4>2. Palpación y Percusión Vesical</h4>
+                    <ul>
+                        <li>Buscar distensión vesical (<strong>globo vesical</strong>), si hay dolor y alteración del ritmo.</li>
+                        <li><strong>Tacto Rectal (Próstata):</strong> Evaluar tamaño, consistencia y morfología (clave en Uropatía Obstructiva Baja).</li>
+                    </ul>
+                </div>
+            </details>
+        </div>
+    </details>
+
+    <details class="seccion" id="seccion4">
+        <summary>IV. Síndromes Principales Desarrollados</summary>
+        <div class="contenido-seccion">
+
+            <details class="sub-seccion">
+                <summary>A. Síndrome Nefrótico (SN)</summary>
+                <div class="contenido-sub-seccion">
+                    <p>Daño no inflamatorio (podocitos) que aumenta permeabilidad a proteínas.</p>
+                    <h4>Componentes Cardinales:</h4>
+                    <ol>
+                        <li><strong>Proteinuria Masiva:</strong> >3,5 g/24h (orina espumosa).</li>
+                        <li><strong>Hipoalbuminemia:</strong> <3 g/dL.</li>
+                        <li><strong>Edema Generalizado (Renal):</strong> Blando, pálido, fóvea, matinal, facial. Puede ser anasarca.</li>
+                        <li><strong>Dislipidemia (Hiperlipidemia):</strong> Aumento de Colesterol y Triglicéridos.</li>
+                        <li><strong>Lipiduria.</strong></li>
+                    </ol>
+                    <h4>Hallazgos Clave en Laboratorio y Orina:</h4>
+                    <ul>
+                        <li><strong>Sedimento Nefrótico:</strong> <strong>Cilindros grasos</strong>, <strong>cuerpos ovales grasos</strong>, gotas de grasa libre ("cruz de malta").</li>
+                        <li><strong>Proteinograma:</strong> Hipoalbuminemia. Gammaglobulina N o baja (primario) o alta (secundario, ej. Lupus).</li>
+                    </ul>
+                    <h4>Fisiopatología del Edema (Teoría Underfilling):</h4>
+                    <p>Daño glomerular → Proteinuria → Hipoalbuminemia → Baja presión oncótica → Agua al intersticio → Edema y baja volemia efectiva → Activación SRAA → Retención Na y H₂O → Más edema.
+                    <br><em>Perla: En SN puro, la TA suele ser baja o normal (hipovolemia).</em></p>
+                    <h4>Complicaciones:</h4>
+                    <ul>
+                        <li><strong>Tromboembólicas:</strong> Estado de hipercoagulabilidad (pérdida Antitrombina III). Riesgo de trombosis de vena renal.</li>
+                        <li><strong>Infecciosas:</strong> Susceptibilidad por pérdida de IgG. Riesgo de peritonitis (S. pneumoniae).</li>
+                        <li><strong>Deterioro Renal:</strong> Puede causar IRC o IRA (por hipovolemia).</li>
+                    </ul>
+                    <h4>Clasificación Clínica (Perla DxD):</h4>
+                    <ul>
+                        <li><strong>SN Puro:</strong> Solo hechos típicos (ej. Cambios Mínimos, Membranosa).</li>
+                        <li><strong>SN Impuro:</strong> Se agrega hematuria glomerular, HTA o IR (sugiere enfermedad sistémica, ej. Lupus).</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>B. Síndrome Nefrítico Agudo (SNA)</summary>
+                <div class="contenido-sub-seccion">
+                    <p>Proceso inflamatorio (glomerulitis) que colapsa capilares.</p>
+                    <h4>Componentes Cardinales:</h4>
+                    <ol>
+                        <li><strong>Hematuria Glomerular:</strong> "Coca-Cola". Sedimento con <strong>cilindros hemáticos</strong> (patognomónico) y GR dismórficos.</li>
+                        <li><strong>Hipertensión Arterial (HTA):</strong> Por expansión del VEC.</li>
+                        <li><strong>Edema:</strong> Por retención hidrosalina. Moderado, agudo, facial.</li>
+                        <li><strong>Oliguria y Deterioro de Función Renal:</strong> Retención nitrogenada.</li>
+                        <li><strong>Proteinuria:</strong> Rango no nefrótico (<3,5 g/24h).</li>
+                    </ol>
+                    <h4>Fisiopatología (Retención Primaria):</h4>
+                    <p>Inflamación glomerular → Baja VFG → Reabsorción tubular distal preservada → Balance positivo de Na → Expansión VEC (hipervolemia) → Edema e HTA.
+                    <br><em>Perla Clínica: Inicio con oliguria y Na urinario bajo (<10) / FENa baja (<1%) (ahorro de Na).</em></p>
+                    <h4>Etiología Típica:</h4>
+                    <ul>
+                        <li><strong>Glomerulonefritis Postinfecciosa:</strong> (ej. Postestreptocócica, 2-3 sem post-infección).</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>C. Insuficiencia Renal Aguda (IRA) / Injuria Renal Aguda</summary>
+                <div class="contenido-sub-seccion">
+                    <p>Pérdida aguda y abrupta (horas/días) y reversible de función renal (aumento Creat ≥0,3 o ≥50% y/o oliguria).</p>
+                    <h4>Clasificación Etiopatogénica (Operativa):</h4>
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tipo de IRA</th>
+                                <th>Mecanismo Fisiopatológico</th>
+                                <th>Índice Urinario Típico</th>
+                                <th>Manifestaciones Clínicas Clave</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Prerrenal (Funcional)</strong></td>
+                                <td>Hipoperfusión Renal (ej. deshidratación, hemorragia, IC). Túbulo intacto.</td>
+                                <td><strong>Osm Urinaria Alta (≥500)</strong>. Na Urinario Bajo (<20). <strong>FENa Bajo (<1%)</strong>.</td>
+                                <td>Signos de hipovolemia (pliegue +, hipotensión ortostática). Rápida reversibilidad.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Renal (Intrínseca)</strong></td>
+                                <td>Daño Estructural (NTA, GN, NTI, vasculitis).</td>
+                                <td><strong>Osm Urinaria Baja (≤350)</strong>. Na Urinario Alto (>40). <strong>FENa Alto (>1%)</strong>.</td>
+                                <td>Signos de sobrehidratación (edema, crepitantes). Sedimento <strong>"sucio"</strong> (cilindros granulosos, epiteliales).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Posrenal (Obstructiva)</strong></td>
+                                <td>Obstrucción vía urinaria (bilateral o en monorreno).</td>
+                                <td>Índices variables.</td>
+                                <td><strong>Anuria total (clave)</strong>. Globo vesical palpable. Alternancia anuria-poliuria.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <p><strong>IRA Rápidamente Progresiva (IRRP):</strong> Deterioro < 3 meses (Creat ≥50%). Histología: GN crescéntica.</p>
+                    <div class="perla-clinica">
+                        <strong>Perla Clínica:</strong> Hemoptisis + IRRP orienta a Síndrome de Goodpasture. Sinusitis + IRRP orienta a Poliangeítis Granulomatosa (Wegener).
+                    </div>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>D. Insuficiencia Renal Crónica (IRC) / ERC</summary>
+                <div class="contenido-sub-seccion">
+                    <p>Alteración progresiva e irreversible de estructura/función renal (> 3 meses).</p>
+                    <p><strong>Causas más frecuentes:</strong> Nefropatía diabética, Nefropatía hipertensiva.</p>
+                    <h4>Manifestaciones Clínicas (Síndrome Urémico Crónico):</h4>
+                    <p>Aparecen con VFG < 30 mL/min.</p>
+                    <ul>
+                        <li><strong>Diuresis:</strong> <strong>Poliuria y Nicturia</strong> (pérdida capacidad de concentración, isostenuria).</li>
+                        <li><strong>Hematológicas:</strong> <strong>Anemia</strong> (normo/normo, déficit EPO). <strong>Coagulopatía</strong> (diátesis hemorrágica, equimosis).</li>
+                        <li><strong>Gastrointestinales:</strong> Anorexia, náuseas, vómitos, aliento urémico (sabor metálico).</li>
+                        <li><strong>Cutáneas:</strong> Palidez amarillenta/ocre. Prurito generalizado.</li>
+                        <li><strong>Cardiovasculares:</strong> HTA (retención volumen). IC. Pericarditis Urémica (frote).</li>
+                        <li><strong>Neuromusculares:</strong> Fatiga, somnolencia, convulsiones, <strong>asterixis (flapping)</strong>.</li>
+                    </ul>
+                    <h4>Diagnóstico de Cronicidad (Perlas Clínicas):</h4>
+                    <ul>
+                        <li>Riñones Ecográficamente <strong>Disminuidos de Tamaño</strong>.</li>
+                        <li>Presencia de Nicturia o Poliuria.</li>
+                        <li>Anemia normocítica y acidosis metabólica.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details class="sub-seccion">
+                <summary>E. Síndrome de Uropatía Obstructiva Baja</summary>
+                <div class="contenido-sub-seccion">
+                    <p>Obstrucción en tracto urinario bajo (vejiga a uretra).</p>
+                    <h4>Manifestaciones Clínicas:</h4>
+                    <ul>
+                        <li><strong>Síntomas de Almacenaje (Irritativos):</strong> Polaquiuria, urgencia miccional, nicturia.</li>
+                        <li><strong>Síntomas de Vaciamiento (Obstructivos):</strong> Chorro débil, dificultad para iniciar micción, tenesmo vesical.</li>
+                        <li><strong>Examen Físico Clave:</strong> Búsqueda de <strong>globo vesical</strong> (palpación/percusión suprapúbica).</li>
+                        <li><strong>Etiología Común:</strong> Hiperplasia Prostática Benigna (HPB). Tacto rectal es fundamental.</li>
+                    </ul>
+                </div>
+            </details>
+        </div>
+    </details>
+
+    <div class="analogia">
+        <h3>Analogía: El Filtro de Café</h3>
+        <p>Imagine el riñón como un filtro de café altamente especializado que, además de filtrar, recicla agua y nutrientes esenciales.</p>
+        <ul>
+            <li><strong>Síndrome Nefrótico:</strong> La malla del filtro está dañada (no inflamada). Las proteínas (albúmina) se escapan masivamente, provocando que el líquido se acumule alrededor (Edema) por caída de la presión interna.</li>
+            <li><strong>Síndrome Nefrítico:</strong> El filtro está inflamado y colapsado. Permite que se escapen glóbulos rojos (Hematuria "Coca-Cola") y reduce drásticamente el filtrado (Oliguria), causando un exceso de agua en la cafetera (Hipertensión y Edema por sobrecarga).</li>
+            <li><strong>Insuficiencia Renal Crónica:</strong> La cantidad de filtros se ha ido perdiendo irreversiblemente. Los restantes trabajan horas extra (Hiperfiltración) pero finalmente se cansan, acumulando desechos (Uremia) y perdiendo la capacidad de concentrar (Nicturia/Poliuria).</li>
+        </ul>
+    </div>
+
+</body>
+</html>
